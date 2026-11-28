@@ -62,12 +62,27 @@
 - [2026-W45：数值计算、数字控制与仿真验证](weekly/2026/2026-week-45.md)
 - [2026-W46：测量链、ADC 与噪声](weekly/2026/2026-week-46.md)
 - [2026-W47：三相功率、标幺值与 BESS 短路比](weekly/2026/2026-week-47.md)
+- [2026-W48：项目一，并网 BESS 反向拆解](weekly/2026/2026-week-48.md)
 - [数值积分、误差与求解器稳定性](foundations/mathematics/numerical-integration-and-solver-stability.md)
 - [采样、混叠与精确 ZOH 离散系统](foundations/control/sampling-zoh-and-discrete-time-systems.md)
 - [数字 PI、零阶保持与控制执行时序](power-electronics/digital-pi-zoh-and-control-timing.md)
 - [测量噪声、ADC 量化与采样抖动](foundations/electrical-engineering/measurement-noise-quantization-and-jitter.md)
 - [Simulink 模型层级、求解器与 PI-RL 实验计划](tools/simulink-model-levels-solvers-and-experiment-plan.md)
 - [仿真可信度、数值收敛与测试判据](verification-validation/simulation-credibility-and-test-criteria.md)
+
+## Project Studies
+
+工程案例按模型、控制实现与验证证据组织，保留项目及阶段标识；基础原理通过相关笔记连接。
+
+### 项目一：并网 BESS 反向拆解
+
+- [模型地图与拆解路线](bess/project01-model-map-and-learning-route.md)
+- [Simulink 端口、参数初始化与测量日志](tools/project01-simulink-parameters-and-signals.md)
+- [并网功率级、调制电压与 LCL](power-electronics/project01-grid-interface-and-lcl.md)
+- [SRF-PLL、dq 电流环与 GFL 程序](ibr-grid-integration/project01-gfl-control-implementation.md)
+- [电池 RC、双向 DC/DC 与直流母线](bess/project01-battery-dcdc-and-dc-link.md)
+- [故障检测、限流优先级与恢复](ibr-grid-integration/project01-fault-current-limits-and-recovery.md)
+- [30 用例、批处理与报告证据链](verification-validation/project01-test-cases-and-report-pipeline.md)
 
 ## Repository Structure
 

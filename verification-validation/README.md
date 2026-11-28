@@ -35,3 +35,8 @@
 ## Notes
 
 - [仿真可信度、数值收敛与测试判据](simulation-credibility-and-test-criteria.md)
+
+## Project Notes
+
+- [项目一：30 用例、MATLAB 批处理与报告证据链](project01-test-cases-and-report-pipeline.md)
+- [项目一模型地图与其他专题](../bess/project01-model-map-and-learning-route.md)

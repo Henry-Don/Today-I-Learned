@@ -29,3 +29,9 @@
 - [频域稳定性、灵敏度与阻抗矩阵接口](frequency-domain-stability-and-impedance-interfaces.md)
 - frequency scanning
 - 多厂商控制交互
+
+## Project Notes
+
+- [项目一：SRF-PLL、dq 电流环与 GFL 控制程序](project01-gfl-control-implementation.md)
+- [项目一：故障检测、限流优先级、无功支撑与恢复](project01-fault-current-limits-and-recovery.md)
+- [项目一模型地图与其他专题](../bess/project01-model-map-and-learning-route.md)

@@ -24,3 +24,10 @@ BESS 是本仓库的主要应用场景。这一层关注从电池约束到电站
 - 站级 P/Q 分配、SoC 策略和调度接口
 
 PCS 内部变流器原理参见 [Power Electronics](../power-electronics/README.md)，并网行为参见 [IBR and Grid Integration](../ibr-grid-integration/README.md)。
+
+## Project Notes
+
+- [项目一：并网 BESS 模型地图与拆解路线](project01-model-map-and-learning-route.md)
+- [项目一：电池 RC、双向 DC/DC 与直流母线能量](project01-battery-dcdc-and-dc-link.md)
+
+项目一的功率级、控制、工具与验证专题由模型地图统一索引。

@@ -17,3 +17,8 @@
 ## Notes
 
 - [Simulink 模型层级、求解器与 PI-RL 实验计划](simulink-model-levels-solvers-and-experiment-plan.md)
+
+## Project Notes
+
+- [项目一：Simulink 端口、参数初始化与测量日志](project01-simulink-parameters-and-signals.md)
+- [项目一模型地图与其他专题](../bess/project01-model-map-and-learning-route.md)
