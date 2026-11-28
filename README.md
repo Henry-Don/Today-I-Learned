@@ -44,12 +44,17 @@
 - [Clarke 与 Park 坐标变换](foundations/electrical-engineering/clarke-and-park-transformations.md)
 - [并网变流器电流动态](power-electronics/converter-current-dynamics.md)
 - [LCL 谐振、模态形状与能量稳定性](power-electronics/lcl-resonance-modal-stability.md)
+- [平均值 VSC 调制、电压口径与 LCL 参数核算](power-electronics/vsc-modulation-and-lcl-parameter-checks.md)
 - [PI 电流环频域设计、时延与级联控制](power-electronics/current-loop-frequency-domain-design.md)
 - [对称分量、零序与接地](power-systems/symmetrical-components-zero-sequence-and-grounding.md)
 - [三相标幺基准、阻抗换算与变压器](power-systems/three-phase-per-unit-and-transformer-bases.md)
 - [PCC 戴维南等效、短路比与电压变化](power-systems/pcc-grid-equivalent-and-scr.md)
 - [BESS 功率、可用能量与放电时长](bess/power-energy-duration-and-soc.md)
+- [并网 BESS 模型架构、精细程度与读图方法](bess/bess-model-architecture-and-fidelity.md)
+- [电池 RC、双向 DC/DC 与直流母线能量](bess/battery-rc-dcdc-and-dc-link-energy.md)
 - [PLL 与 SRF-PLL](ibr-grid-integration/pll-and-srf-pll.md)
+- [GFL 控制信号流与离散实现](ibr-grid-integration/gfl-control-signal-flow-and-implementation.md)
+- [故障电流优先级、无功支撑与 Anti-windup](ibr-grid-integration/fault-current-priority-and-anti-windup.md)
 - [频域稳定性与阻抗分析接口](ibr-grid-integration/frequency-domain-stability-and-impedance-interfaces.md)
 - [2026-W37：三角、复数、相量与复功率](weekly/2026/2026-week-37.md)
 - [2026-W38：坐标变换与变流器电流动态](weekly/2026/2026-week-38.md)
@@ -62,27 +67,15 @@
 - [2026-W45：数值计算、数字控制与仿真验证](weekly/2026/2026-week-45.md)
 - [2026-W46：测量链、ADC 与噪声](weekly/2026/2026-week-46.md)
 - [2026-W47：三相功率、标幺值与 BESS 短路比](weekly/2026/2026-week-47.md)
-- [2026-W48：项目一，并网 BESS 反向拆解](weekly/2026/2026-week-48.md)
+- [2026-W48：并网 BESS 建模、控制实现与自动验证](weekly/2026/2026-week-48.md)
 - [数值积分、误差与求解器稳定性](foundations/mathematics/numerical-integration-and-solver-stability.md)
 - [采样、混叠与精确 ZOH 离散系统](foundations/control/sampling-zoh-and-discrete-time-systems.md)
 - [数字 PI、零阶保持与控制执行时序](power-electronics/digital-pi-zoh-and-control-timing.md)
 - [测量噪声、ADC 量化与采样抖动](foundations/electrical-engineering/measurement-noise-quantization-and-jitter.md)
 - [Simulink 模型层级、求解器与 PI-RL 实验计划](tools/simulink-model-levels-solvers-and-experiment-plan.md)
+- [Simulink 与 Simscape：端口、参数初始化和测量日志](tools/simulink-ports-parameters-and-logging.md)
 - [仿真可信度、数值收敛与测试判据](verification-validation/simulation-credibility-and-test-criteria.md)
-
-## Project Studies
-
-工程案例按模型、控制实现与验证证据组织，保留项目及阶段标识；基础原理通过相关笔记连接。
-
-### 项目一：并网 BESS 反向拆解
-
-- [模型地图与拆解路线](bess/project01-model-map-and-learning-route.md)
-- [Simulink 端口、参数初始化与测量日志](tools/project01-simulink-parameters-and-signals.md)
-- [并网功率级、调制电压与 LCL](power-electronics/project01-grid-interface-and-lcl.md)
-- [SRF-PLL、dq 电流环与 GFL 程序](ibr-grid-integration/project01-gfl-control-implementation.md)
-- [电池 RC、双向 DC/DC 与直流母线](bess/project01-battery-dcdc-and-dc-link.md)
-- [故障检测、限流优先级与恢复](ibr-grid-integration/project01-fault-current-limits-and-recovery.md)
-- [30 用例、批处理与报告证据链](verification-validation/project01-test-cases-and-report-pipeline.md)
+- [配置驱动的仿真测试、指标复核与报告证据链](verification-validation/configuration-driven-simulation-and-reporting.md)
 
 ## Repository Structure
 
@@ -114,4 +107,5 @@ Today-I-Learned/
 - 除非另有说明，相量采用 RMS 值，正弦稳态采用余弦参考。
 - 复功率采用被动符号约定：$\underline{S}=\underline{V}\underline{I}^{*}=P+jQ$。
 - 理论笔记至少说明定义、推导、工程意义、适用条件、符号约定、常见误区和相关主题。
+- 工程学习笔记按可复用的知识主题归类；具体工程放在案例小节，注明配置、实现差异和结果边界。
 - 公式使用 GitHub 支持的数学语法；避免不受支持的宏，并让行内公式与中文标点之间保留空格。

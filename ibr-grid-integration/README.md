@@ -6,6 +6,8 @@
 
 - GFL 为何依赖 PLL
 - [PLL、SRF-PLL 与 PCC 电压反馈](pll-and-srf-pll.md)
+- [GFL 控制信号流与离散实现](gfl-control-signal-flow-and-implementation.md)
+- [故障电流优先级、无功支撑与 Anti-windup](fault-current-priority-and-anti-windup.md)
 - dq 电流控制、P/Q 与 DC-link 外环
 - 电流源外特性、限流和故障恢复
 
@@ -29,9 +31,3 @@
 - [频域稳定性、灵敏度与阻抗矩阵接口](frequency-domain-stability-and-impedance-interfaces.md)
 - frequency scanning
 - 多厂商控制交互
-
-## Project Notes
-
-- [项目一：SRF-PLL、dq 电流环与 GFL 控制程序](project01-gfl-control-implementation.md)
-- [项目一：故障检测、限流优先级、无功支撑与恢复](project01-fault-current-limits-and-recovery.md)
-- [项目一模型地图与其他专题](../bess/project01-model-map-and-learning-route.md)

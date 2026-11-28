@@ -5,6 +5,7 @@ BESS 是本仓库的主要应用场景。这一层关注从电池约束到电站
 ## Battery and BMS Foundation
 
 - [BESS 功率、可用能量与放电时长](power-energy-duration-and-soc.md)
+- [电池 RC、双向 DC/DC 与直流母线能量](battery-rc-dcdc-and-dc-link-energy.md)
 
 - cell、module、rack 与 container
 - SoC、SoH、SoE 和 C-rate
@@ -16,6 +17,7 @@ BESS 是本仓库的主要应用场景。这一层关注从电池约束到电站
 
 ## Plant Architecture and Controls
 
+- [并网 BESS 模型架构、精细程度与读图方法](bess-model-architecture-and-fidelity.md)
 - PCS、PPC、EMS 与 SCADA 的职责边界
 - 辅助电源、HVAC、消防、变压器和集电线路
 - AC-coupled 与 DC-coupled
@@ -24,10 +26,3 @@ BESS 是本仓库的主要应用场景。这一层关注从电池约束到电站
 - 站级 P/Q 分配、SoC 策略和调度接口
 
 PCS 内部变流器原理参见 [Power Electronics](../power-electronics/README.md)，并网行为参见 [IBR and Grid Integration](../ibr-grid-integration/README.md)。
-
-## Project Notes
-
-- [项目一：并网 BESS 模型地图与拆解路线](project01-model-map-and-learning-route.md)
-- [项目一：电池 RC、双向 DC/DC 与直流母线能量](project01-battery-dcdc-and-dc-link.md)
-
-项目一的功率级、控制、工具与验证专题由模型地图统一索引。

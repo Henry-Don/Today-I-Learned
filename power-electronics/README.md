@@ -11,6 +11,7 @@
 - 采样、驱动、隔离和硬件保护
 - DC-link 与 L/LCL 滤波器
 - [LCL 谐振、模态形状与能量稳定性](lcl-resonance-modal-stability.md)
+- [平均值 VSC 调制、电压口径与 LCL 参数核算](vsc-modulation-and-lcl-parameter-checks.md)
 - EMC 基础
 
 ## Modulation and Control
@@ -28,8 +29,3 @@
 - 限幅、饱和与 anti-windup
 
 并网控制特性、GFL/GFM 以及弱电网交互继续放在 [IBR and Grid Integration](../ibr-grid-integration/README.md)。
-
-## Project Notes
-
-- [项目一：并网功率级、调制电压与 LCL 参数核算](project01-grid-interface-and-lcl.md)
-- [项目一模型地图与其他专题](../bess/project01-model-map-and-learning-route.md)
