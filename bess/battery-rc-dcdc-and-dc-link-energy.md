@@ -155,3 +155,4 @@ $$
 - [BESS 功率、可用能量与放电时长](power-energy-duration-and-soc.md)
 - [微分方程与动态系统基础](../foundations/mathematics/differential-equations-and-dynamic-systems.md)
 - [并网变流器电流动态](../power-electronics/converter-current-dynamics.md)
+- [二倍频功率与直流母线纹波推导](../power-electronics/unbalanced-power-and-dc-link-ripple.md#2-从能量守恒到-dc-link-纹波)

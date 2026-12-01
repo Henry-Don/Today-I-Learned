@@ -4,6 +4,8 @@
 
 ## Grid Following
 
+- [负序控制、相电流约束与 IBR 不平衡响应](negative-sequence-control-and-unbalanced-response.md)
+
 - GFL 为何依赖 PLL
 - [PLL、SRF-PLL 与 PCC 电压反馈](pll-and-srf-pll.md)
 - [GFL 控制信号流与离散实现](gfl-control-signal-flow-and-implementation.md)

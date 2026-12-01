@@ -81,6 +81,42 @@ $$
 
 同一变换适用于电压相量；相序改变时应重新核对矩阵。[MathWorks 的对称分量变换文档](https://www.mathworks.com/help/simscape-electrical/ref/symmetricalcomponentstransform.html)采用相同的三类序分量概念。
 
+### 1.4 三次单位根与 Fortescue 正交性
+
+为便于矩阵推导，简记 $a=a_s=e^{j2\pi/3}$，并令序排列为 `[0,1,2]`。有
+
+$$
+a^3=1,\quad 1+a+a^2=0,\quad a^*=a^2,\quad a^2-a=-j\sqrt3.
+$$
+
+乘以 a 旋转 +120°，乘以 $a^2$ 旋转 −120°，幅值不变。负序描述反相序，零序描述三相同相；它们的真实各相信号仍可为 50 Hz，既非负有功，也非直流。
+
+令三种基向量组成
+
+$$
+F=\begin{bmatrix}1&1&1\\1&a^2&a\\1&a&a^2\end{bmatrix}.
+$$
+
+每列自身复内积为 3，异列内积为 $1+a+a^2=0$，故 $F^HF=3I$、$F^{-1}=F^H/3$。于是三相相量等于 F 乘序相量，任意三相复向量有唯一序分解；$F/\sqrt3$ 为酉矩阵。经典归一化让平衡正序的正序分量等于 A 相相量。
+
+普通转置与共轭转置不同，不能互换。该变换与三点 DFT 有排列及归一化上的对应关系，没有减少坐标维数。
+
+### 1.5 指定相量扫描与 VUF
+
+省略相量下划线，以 $V_{abc}=[s,a^2,a]^T$、实数 $0\le s\le1$ 为指定输入，得
+
+$$
+V_0=V_2=(s-1)/3,\qquad V_1=(s+2)/3.
+$$
+
+平衡点 s=1 仅含正序；s=0.5 得零、负序各 −1/6，正序 5/6；s=0 得 $[-1/3,2/3,-1/3]^T$，逆变换恢复 $[0,a^2,a]^T$。
+
+$$
+VUF=100\frac{\lvert V_2\rvert}{\lvert V_1\rvert}\%=100\frac{1-s}{s+2}\%.
+$$
+
+三点 VUF 分别为 0%、20%、50%。这只是指定电压扫描，不是一般 SLG 故障解。VUF 不包含零序，正序接近零时也可能失去解释意义；可接受阈值需由具体需求确定。
+
 ## 2. 零序路径、变压器与故障
 
 ### 2.1 零序为什么与公共回路有关
@@ -148,6 +184,56 @@ $$
 
 特别是单相接地故障，零序路径决定了回路能否形成及其阻抗。远处线路侧没有零序电流，并不说明故障点附近没有零序电流，变压器可以隔离两侧的零序端口通道。
 
+### 2.4 对称阻抗矩阵的序解耦
+
+$$
+Z_{abc}=\begin{bmatrix}Z_s&Z_m&Z_m\\Z_m&Z_s&Z_m\\Z_m&Z_m&Z_s\end{bmatrix},\qquad V_{abc}=Z_{abc}I_{abc}.
+$$
+
+这里 $V$ 可表示元件的电压降；不要将它不加电源项就当作完整戴维南端电压。代入 $V_{abc}=FV_{012}$、$I_{abc}=FI_{012}$：
+
+$$
+\boxed{Z_{012}=F^{-1}Z_{abc}F},\qquad V_{012}=Z_{012}I_{012}.
+$$
+
+### 2.5 特征向量与序阻抗
+
+$$
+Z_{abc}w_0=(Z_s+2Z_m)w_0,
+$$
+
+$$
+Z_{abc}w_1=(Z_s-Z_m)w_1,\qquad Z_{abc}w_2=(Z_s-Z_m)w_2.
+$$
+
+例如正序第一行 $Z_s+Z_m(a+a^2)=Z_s-Z_m$，其余两行依同一循环关系成立。于是
+
+$$
+Z_{abc}F=F\operatorname{diag}(Z_s+2Z_m,Z_s-Z_m,Z_s-Z_m).
+$$
+
+故
+
+$$
+\boxed{Z_{012}=\operatorname{diag}(Z_0,Z_1,Z_2)},\qquad Z_0=Z_s+2Z_m,\quad Z_1=Z_2=Z_s-Z_m.
+$$
+
+三个独立序方程为 $V_0=Z_0I_0,V_1=Z_1I_1,V_2=Z_2I_2$。这里的特征值是阻抗，而不是连续时间自然模态的衰减率；不能用左半平面判据判断这些阻抗特征值。
+
+### 2.6 分解与解耦的适用边界
+
+Fortescue 与三点离散傅里叶变换只差排列及归一化约定。三次单位根构成傅里叶基底，可以对角化循环矩阵。以上示例还具有相同互阻抗，故 $Z_1=Z_2$；一般循环矩阵不要求两个序阻抗相等。
+
+任意三相相量都能进行序分解，但不对称线路、旋转设备或控制系统可能产生非对角的 $Z_{012}$：
+
+$$
+Z_{012}=\begin{bmatrix}Z_{00}&Z_{01}&Z_{02}\\Z_{10}&Z_{11}&Z_{12}\\Z_{20}&Z_{21}&Z_{22}\end{bmatrix}.
+$$
+
+**数学分解总可执行；独立序网络需要对称性及模型假设。**
+
+中性点阻抗若已计入零序阻抗，不再重复加入 $3Z_n$。不接地星形侧在理想条件下没有中性点返回通路；Yg–Yg 是否提供零序通路，还取决于两侧接地、铁芯和完整回路。
+
 ## 3. 接地、坐标变换与 IBR 接口
 
 ### 3.1 保护接地与系统中性点接地
@@ -185,3 +271,7 @@ IBR 故障研究还需检查实际每相电流、正负序分配、变压器接�
 - [Clarke 与 Park 坐标变换](../foundations/electrical-engineering/clarke-and-park-transformations.md)
 - [PLL 与 SRF-PLL](../ibr-grid-integration/pll-and-srf-pll.md)
 - [并网变流器电流动态](../power-electronics/converter-current-dynamics.md)
+
+- [不平衡故障序网络与解析计算](unbalanced-fault-sequence-networks.md)
+- [负序控制与 IBR 不平衡响应](../ibr-grid-integration/negative-sequence-control-and-unbalanced-response.md)
+- [序测量与 FRT 测试](../verification-validation/unbalanced-fault-measurement-and-frt-tests.md)

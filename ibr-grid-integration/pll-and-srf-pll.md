@@ -176,3 +176,4 @@ $$
 - [对称分量、零序与接地](../power-systems/symmetrical-components-zero-sequence-and-grounding.md)
 - [并网变流器电流动态](../power-electronics/converter-current-dynamics.md)
 - [极点、零点、带宽与稳态误差](../foundations/control/poles-zeros-bandwidth-and-steady-state-error.md)
+- [负序空间矢量、双同步坐标及序耦合](negative-sequence-control-and-unbalanced-response.md#1-正负序空间矢量与同步-dq)

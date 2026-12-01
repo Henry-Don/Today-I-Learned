@@ -16,6 +16,8 @@
 
 ## Modulation and Control
 
+- [不平衡三相功率、序交叉项与直流母线纹波](unbalanced-power-and-dc-link-ripple.md)
+
 - PWM 与 SVPWM
 - [abc、αβ 与 dq 坐标变换](../foundations/electrical-engineering/clarke-and-park-transformations.md)
 - [并网变流器电流动态](converter-current-dynamics.md)

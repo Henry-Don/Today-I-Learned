@@ -31,6 +31,12 @@
 
 ## Current Notes
 
+- [不平衡故障序网络与解析计算](power-systems/unbalanced-fault-sequence-networks.md)
+- [负序控制与 IBR 不平衡响应](ibr-grid-integration/negative-sequence-control-and-unbalanced-response.md)
+- [不平衡功率与直流母线纹波](power-electronics/unbalanced-power-and-dc-link-ripple.md)
+- [序测量与 FRT 测试](verification-validation/unbalanced-fault-measurement-and-frt-tests.md)
+- [2026-W49：对称分量、不平衡故障与 BESS 响应](weekly/2026/2026-week-49.md)
+
 - [三角函数与复数](foundations/mathematics/trigonometry-and-complex-numbers.md)
 - [矩阵与坐标变换](foundations/mathematics/matrices-and-coordinate-transformations.md)
 - [微分方程与动态系统基础](foundations/mathematics/differential-equations-and-dynamic-systems.md)

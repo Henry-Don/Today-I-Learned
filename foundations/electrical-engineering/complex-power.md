@@ -390,3 +390,4 @@ d 轴对齐 PCC 正序电压且 $v_{d,\mathrm{pu}}=1$ 时，$P_{\mathrm{pu}}=i_{
 - [BESS 功率、可用能量与放电时长](../../bess/power-energy-duration-and-soc.md)
 - [三相标幺基准、阻抗换算与变压器](../../power-systems/three-phase-per-unit-and-transformer-bases.md)
 - [Clarke 与 Park 的幅值不变归一化](clarke-and-park-transformations.md#46-幅值不变归一化)
+- [不平衡下的各序复功率、二倍频交叉项与母线纹波](../../power-electronics/unbalanced-power-and-dc-link-ripple.md)
