@@ -113,6 +113,24 @@ PLL 估计的是输入电压的选定相位，通常是基波或正序基波相�
 
 GFM 的控制角通常由内部功率同步或振荡器动态生成。部分实现仍会使用 PLL 做测量或并网前同步，但不能据此把 PLL 当成所有 dq 控制的必需角度来源。
 
+### 2.3 未归一化环的状态矩阵
+
+本小节沿用第 1.3 节的角差方向，取 $\delta=\theta_g-\hat\theta$，故 $v_q=V\sin\delta$。若 $\hat\omega=\omega_0+K_pv_q+K_i\xi$、$\dot\xi=v_q$，定义 $\Delta\omega_g=\dot\theta_g-\omega_0$，则
+
+$$
+\dot\delta=\Delta\omega_g-K_pV\sin\delta-K_i\xi,\qquad
+\dot\xi=V\sin\delta.
+$$
+
+在锁定点 $\delta_0=\xi_0=\Delta\omega_{g,0}=0$，并视 $V$ 为固定正幅值，得到
+
+$$
+A_{\rm PLL}=\begin{bmatrix}-K_pV&-K_i\\V&0\end{bmatrix},\qquad
+B_{\omega}=\begin{bmatrix}1\\0\end{bmatrix}.
+$$
+
+特征多项式为 $s^2+K_pVs+K_iV$。对正增益，自然角频率为 $\sqrt{K_iV}$，阻尼比为 $K_pV/(2\sqrt{K_iV})$。若改用 $\hat\theta-\theta_g$，第一状态反号，矩阵交叉项和频率输入项随之换号，特征值不变。该模型将 PCC 电压视为输入，弱网闭环研究需加入电流经网侧阻抗改变 PCC 电压的路径。
+
 ## 3. 不平衡、PCC 与弱电网交互
 
 ### 3.1 不平衡电压对单个 SRF-PLL 的影响
@@ -177,3 +195,4 @@ $$
 - [并网变流器电流动态](../power-electronics/converter-current-dynamics.md)
 - [极点、零点、带宽与稳态误差](../foundations/control/poles-zeros-bandwidth-and-steady-state-error.md)
 - [负序空间矢量、双同步坐标及序耦合](negative-sequence-control-and-unbalanced-response.md#1-正负序空间矢量与同步-dq)
+- [工作点线性化的一般推导](../foundations/control/nonlinear-small-signal-linearization.md)

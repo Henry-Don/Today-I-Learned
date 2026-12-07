@@ -36,6 +36,7 @@
 - [不平衡功率与直流母线纹波](power-electronics/unbalanced-power-and-dc-link-ripple.md)
 - [序测量与 FRT 测试](verification-validation/unbalanced-fault-measurement-and-frt-tests.md)
 - [2026-W49：对称分量、不平衡故障与 BESS 响应](weekly/2026/2026-week-49.md)
+- [2026-W50：小信号分析与非线性系统线性化](weekly/2026/2026-week-50.md)
 
 - [三角函数与复数](foundations/mathematics/trigonometry-and-complex-numbers.md)
 - [矩阵与坐标变换](foundations/mathematics/matrices-and-coordinate-transformations.md)
@@ -45,12 +46,14 @@
 - [控制系统频域分析：Bode、反馈与稳定裕度](foundations/control/control-frequency-domain-analysis.md)
 - [状态空间、特征值与自然模态](foundations/control/state-space-eigenvalues-and-modes.md)
 - [状态反馈、PI 增广与小信号稳定性](foundations/control/state-space-feedback-and-small-signal-stability.md)
+- [非线性系统的小信号线性化](foundations/control/nonlinear-small-signal-linearization.md)
 - [正弦稳态与相量](foundations/electrical-engineering/sinusoidal-steady-state-and-phasors.md)
 - [复功率与 BESS PCS 的 P-Q 能力](foundations/electrical-engineering/complex-power.md)
 - [Clarke 与 Park 坐标变换](foundations/electrical-engineering/clarke-and-park-transformations.md)
 - [并网变流器电流动态](power-electronics/converter-current-dynamics.md)
 - [LCL 谐振、模态形状与能量稳定性](power-electronics/lcl-resonance-modal-stability.md)
 - [平均值 VSC 调制、电压口径与 LCL 参数核算](power-electronics/vsc-modulation-and-lcl-parameter-checks.md)
+- [恒功率负载与 Boost 变流器的工作点线性化](power-electronics/dc-converter-and-cpl-linearization.md)
 - [PI 电流环频域设计、时延与级联控制](power-electronics/current-loop-frequency-domain-design.md)
 - [对称分量、零序与接地](power-systems/symmetrical-components-zero-sequence-and-grounding.md)
 - [三相标幺基准、阻抗换算与变压器](power-systems/three-phase-per-unit-and-transformer-bases.md)
@@ -81,6 +84,7 @@
 - [Simulink 模型层级、求解器与 PI-RL 实验计划](tools/simulink-model-levels-solvers-and-experiment-plan.md)
 - [Simulink 与 Simscape：端口、参数初始化和测量日志](tools/simulink-ports-parameters-and-logging.md)
 - [仿真可信度、数值收敛与测试判据](verification-validation/simulation-credibility-and-test-criteria.md)
+- [小信号模型验证](verification-validation/small-signal-model-validation.md)
 - [配置驱动的仿真测试、指标复核与报告证据链](verification-validation/configuration-driven-simulation-and-reporting.md)
 
 ## Repository Structure

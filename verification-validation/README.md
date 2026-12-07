@@ -35,5 +35,6 @@
 ## Notes
 
 - [仿真可信度、数值收敛与测试判据](simulation-credibility-and-test-criteria.md)
+- [小信号模型验证](small-signal-model-validation.md)
 - [配置驱动的仿真测试、指标复核与报告证据链](configuration-driven-simulation-and-reporting.md)
 - [不平衡故障的序测量、FRT 测试与证据边界](unbalanced-fault-measurement-and-frt-tests.md)

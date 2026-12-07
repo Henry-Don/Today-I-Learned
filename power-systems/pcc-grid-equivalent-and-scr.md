@@ -93,6 +93,30 @@ $$
 
 本节用标幺量说明方程结构。节点类型、约束、潮流 Jacobian 与 Newton–Raphson 求解属于后续学习。
 
+### 3.4 功角斜率与同步刚度
+
+简化感性网络，恒定两侧电压幅值：$P=P_{max}\sin\delta$，$P_{max}=EV/X$。
+
+$$
+\Delta P\approx K_s\Delta\delta,\qquad K_s=P_{max}\cos\delta_0.
+$$
+
+角度以弧度求导。0、30、60、90、120 度对应归一化 $K_s$ 为 1、0.866、0.5、0、-0.5。在经典同步动态模型中，$M$ 表示惯量系数，$D$ 表示阻尼，功角以弧度计。固定幅值条件下有
+
+$$
+M\ddot\delta+D\dot\delta=P_m-P_{max}\sin\delta,
+$$
+
+$$
+M\Delta\ddot\delta+D\Delta\dot\delta+K_s\Delta\delta=\Delta P_m.
+$$
+
+$$
+A=\begin{bmatrix}0&1\\-K_s/M&-D/M\end{bmatrix}.
+$$
+
+$M,D>0$ 时，$K_s>0$ 局部渐近稳定，$K_s=0$ 一阶判据不充分，$K_s<0$ 不稳定。适用于简化同步动态理解，不可替代完整 GFM/GFL 内外环模型。
+
 ## 4. 电网强度与动态分析入口
 
 ### 4.1 从 SCR 到 GFL 控制交互
@@ -107,3 +131,4 @@ SCR 可作为选择详细研究工况的初筛指标。传统强弱网分类依�
 - [PLL 与 PCC 电压反馈](../ibr-grid-integration/pll-and-srf-pll.md)
 - [从 LCL 到弱电网反馈](../ibr-grid-integration/frequency-domain-stability-and-impedance-interfaces.md#32-弱电网增加了另一条反馈链)
 - [W47 贯穿案例](../weekly/2026/2026-week-47.md)
+- [局部稳定与非线性工作点](../foundations/control/nonlinear-small-signal-linearization.md#4-模态传递函数与稳定性范围)

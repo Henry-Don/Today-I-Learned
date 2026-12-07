@@ -200,6 +200,16 @@ $\mathbf I$ 是单位矩阵。若导纳定义改为向电网注入电流，符�
 
 本节不展开矩阵 argument principle、模型识别和 generalized Nyquist 的完整证明。
 
+### 4.4 由工作点模型提取端口导纳
+
+给定固定工况与输入输出定义，将端口电压扰动选为输入，将同一测量边界的端口电流增量选为输出。由 $\Delta\dot x=A\Delta x+B_v\Delta v_{dq}$ 和 $\Delta i_{dq}=C_i\Delta x+D_{iv}\Delta v_{dq}$，取零初始增量可得
+
+$$
+Y_{dq}(s)=C_i(sI-A)^{-1}B_v+D_{iv}.
+$$
+
+$D_{iv}$ 表示端口量的直接一阶关系，可能来自代数网络约束。比较计算与频率注入时，要统一电流参考方向、固定其他输入、使用相同坐标和基准。形式上的 $Y_{dq}(j\omega)$ 可以在某些频点求值，即使内部存在不稳定模态，此时稳态注入结果未必存在。单一元素只描述相应输入输出通道。
+
 ## 5. 研究边界与后续学习
 
 ### 5.1 已建立的接口与尚未完成的内容
@@ -231,3 +241,5 @@ $\mathbf I$ 是单位矩阵。若导纳定义改为向电网注入电流，符�
 - [PLL 与 SRF-PLL](pll-and-srf-pll.md)
 - [Clarke 与 Park 坐标变换](../foundations/electrical-engineering/clarke-and-park-transformations.md)
 - [矩阵与坐标变换](../foundations/mathematics/matrices-and-coordinate-transformations.md)
+- [工作点与 Jacobian](../foundations/control/nonlinear-small-signal-linearization.md)
+- [时域与频域对照验证](../verification-validation/small-signal-model-validation.md)

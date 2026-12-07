@@ -12,6 +12,7 @@
 - DC-link 与 L/LCL 滤波器
 - [LCL 谐振、模态形状与能量稳定性](lcl-resonance-modal-stability.md)
 - [平均值 VSC 调制、电压口径与 LCL 参数核算](vsc-modulation-and-lcl-parameter-checks.md)
+- [恒功率负载与 Boost 变流器的工作点线性化](dc-converter-and-cpl-linearization.md)
 - EMC 基础
 
 ## Modulation and Control
