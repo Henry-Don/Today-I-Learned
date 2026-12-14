@@ -37,6 +37,7 @@
 - [序测量与 FRT 测试](verification-validation/unbalanced-fault-measurement-and-frt-tests.md)
 - [2026-W49：对称分量、不平衡故障与 BESS 响应](weekly/2026/2026-week-49.md)
 - [2026-W50：小信号分析与非线性系统线性化](weekly/2026/2026-week-50.md)
+- [2026-W51：小信号线性化的课后追问与重讲](weekly/2026/2026-week-51.md)
 
 - [三角函数与复数](foundations/mathematics/trigonometry-and-complex-numbers.md)
 - [矩阵与坐标变换](foundations/mathematics/matrices-and-coordinate-transformations.md)
